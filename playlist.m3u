@@ -1,4 +1,4 @@
-#EXTM3U name="MY_Playlist_generator V4.1" x-tvg-url="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/epg.xml" generated-time="UTC2026-12-05 02:21:07"
+#EXTM3U name="MY_Playlist_generator V4.1" x-tvg-url="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/epg.xml" generated-time="UTC2026-12-06 11:37:39"
 #EXTINF:-1 channel-number="1" tvg-id="1" tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/CCTV1.png" group-title="CCTV频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225880/10000100000000060000000000025506_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV1
 rtp://239.3.1.129:8008
 #EXTINF:-1 channel-number="2" tvg-id="2" tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/CCTV2.png" group-title="CCTV频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226036/10000100000000060000000000285832_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV2
@@ -38,6 +38,9 @@ rtp://239.3.1.65:8132
 rtp://239.3.1.153:8136
 #EXTINF:-1 channel-number="16" tvg-id="16" tvg-name="CCTV16" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/CCTV16.png" group-title="CCTV频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226148/10000100000000060000000001234273_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV16
 rtp://239.3.1.184:8001
+#EXTINF:-1 channel-number="86" tvg-id="86" tvg-name="CCTV16超清" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/CCTV16超清.png" group-title="CCTV频道",CCTV16超清
+rtp://239.3.1.206:8001
+#【警告】未找到频道[CCTV16超清]rtp://239.3.1.206:8001的时移地址
 #EXTINF:-1 channel-number="17" tvg-id="17" tvg-name="CCTV17" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/CCTV17.png" group-title="CCTV频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226095/10000100000000060000000000705941_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV17
 rtp://239.3.1.151:8144
 #EXTINF:-1 channel-number="85" tvg-id="85" tvg-name="CCTV4K" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/CCTV4K.png" group-title="CCTV频道",CCTV4K
@@ -271,6 +274,8 @@ rtp://239.3.1.92:4120
 rtp://239.3.1.91:4120
 #EXTINF:-1 channel-number="372" tvg-id="372" tvg-name="红色影院" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/红色影院.png" group-title="TS频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226032/10000100000000060000000000285660_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",红色影院
 rtp://239.3.1.88:4120
+#EXTINF:-1 channel-number="369" tvg-id="369" tvg-name="经典剧场" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/经典剧场.png" group-title="TS频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226023/10000100000000060000000000285657_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",经典剧场
+rtp://239.3.1.85:4120
 #EXTINF:-1 channel-number="202" tvg-id="202" tvg-name="热播剧场" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/热播剧场.png" group-title="TS频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225855/10000100000000060000000000025078_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",热播剧场
 rtp://239.3.1.194:9020
 #EXTINF:-1 channel-number="351" tvg-id="351" tvg-name="城市剧场" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/城市剧场.png" group-title="TS频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226037/10000100000000060000000000285839_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",城市剧场
@@ -316,8 +321,3 @@ rtp://239.3.1.71:4120
 #【警告】未找到频道[地理]rtp://239.3.1.71:4120的时移地址
 #EXTINF:-1 channel-number="354" tvg-id="354" tvg-name="音乐现场" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/音乐现场.png" group-title="体验频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226014/10000100000000060000000000285642_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",音乐现场
 rtp://239.3.1.70:4120
-#EXTINF:-1 channel-number="86" tvg-id="86" tvg-name="CCTV-16 奥林匹克[超清HDR]" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/CCTV-16 奥林匹克[超清HDR].png" group-title="新增频道",CCTV-16 奥林匹克[超清HDR]
-rtp://239.3.1.206:8001
-#【警告】未找到频道[CCTV-16 奥林匹克[超清HDR]]rtp://239.3.1.206:8001的时移地址
-#EXTINF:-1 channel-number="369" tvg-id="369" tvg-name="经典剧场[高清]" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/经典剧场[高清].png" group-title="新增频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226023/10000100000000060000000000285657_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",经典剧场[高清]
-rtp://239.3.1.85:4120

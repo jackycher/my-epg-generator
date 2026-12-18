@@ -1,12 +1,13 @@
 name: PLAYLIST_EPG Generator
 
-# 定时触发（每天凌晨3点运行，时区为UTC，对应北京时间11点；如需北京时间3点，设置为 19:00）
+# 触发方式：定时（北京时间每天 08:00）+ 推送到 main + 手动触发
+# 注意：cron 使用 UTC 时区，北京时间 = UTC + 8，因此北京时间 08:00 对应 UTC 00:00
 on:
   push:
     # 指定要监听的分支（多个分支用数组，如 ['main', 'dev']）
     branches: [ "main" ]
   schedule:
-    - cron: '0 20 * * *'  # UTC时间20点 = 北京时间凌晨4点
+    - cron: '0 0 * * *'  # UTC 00:00 = 北京时间 08:00
   # 手动触发
   workflow_dispatch:
 

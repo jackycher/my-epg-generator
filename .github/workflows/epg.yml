@@ -1,8 +1,7 @@
 name: EPG Generator
 
-# 定时触发（每天凌晨3点运行，时区为UTC，对应北京时间11点；如需北京时间3点，设置为 19:00）
+# 仅手动触发（不设定时，定时统一由 main.yml 负责）
 on:
-
   # 手动触发
   workflow_dispatch:
 

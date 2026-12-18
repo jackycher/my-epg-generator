@@ -1,4 +1,4 @@
-#EXTM3U name="MY_Playlist_generator V4.1" x-tvg-url="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/epg.xml" generated-time="UTC2026-12-18 12:48:32"
+#EXTM3U name="MY_Playlist_generator V4.1" x-tvg-url="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/epg.xml" generated-time="UTC2026-12-18 12:57:53"
 #EXTINF:-1 channel-number="1" tvg-id="1" tvg-name="CCTV1" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/CCTV1.png" group-title="CCTV频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225880/10000100000000060000000000025506_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV1
 rtp://239.3.1.129:8008
 #EXTINF:-1 channel-number="2" tvg-id="2" tvg-name="CCTV2" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/CCTV2.png" group-title="CCTV频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221226036/10000100000000060000000000285832_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",CCTV2
@@ -88,6 +88,21 @@ rtp://239.3.1.144:3005
 #EXTINF:-1 channel-number="412" tvg-id="412" tvg-name="四川卫视4K" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/四川卫视4K.png" group-title="WS频道",四川卫视4K
 rtp://239.3.1.131:3001
 #【警告】未找到频道[四川卫视4K]rtp://239.3.1.131:3001的时移地址
+#EXTINF:-1 channel-number="413" tvg-id="413" tvg-name="天津卫视4K" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/天津卫视4K.png" group-title="WS频道",天津卫视4K
+rtp://239.3.1.178:3011
+#【警告】未找到频道[天津卫视4K]rtp://239.3.1.178:3011的时移地址
+#EXTINF:-1 channel-number="414" tvg-id="414" tvg-name="辽宁卫视4K" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/辽宁卫视4K.png" group-title="WS频道",辽宁卫视4K
+rtp://239.3.1.171:3008
+#【警告】未找到频道[辽宁卫视4K]rtp://239.3.1.171:3008的时移地址
+#EXTINF:-1 channel-number="415" tvg-id="415" tvg-name="贵州卫视4K" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/贵州卫视4K.png" group-title="WS频道",贵州卫视4K
+rtp://239.3.1.170:3007
+#【警告】未找到频道[贵州卫视4K]rtp://239.3.1.170:3007的时移地址
+#EXTINF:-1 channel-number="416" tvg-id="416" tvg-name="重庆卫视4K" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/重庆卫视4K.png" group-title="WS频道",重庆卫视4K
+rtp://239.3.1.177:3009
+#【警告】未找到频道[重庆卫视4K]rtp://239.3.1.177:3009的时移地址
+#EXTINF:-1 channel-number="417" tvg-id="417" tvg-name="江西卫视4K" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/江西卫视4K.png" group-title="WS频道",江西卫视4K
+rtp://239.3.1.176:3010
+#【警告】未找到频道[江西卫视4K]rtp://239.3.1.176:3010的时移地址
 #EXTINF:-1 channel-number="21" tvg-id="21" tvg-name="北京卫视" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/北京卫视.png" group-title="WS频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225870/10000100000000060000000000025099_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",北京卫视
 rtp://239.3.1.241:8000
 #EXTINF:-1 channel-number="41" tvg-id="41" tvg-name="湖南卫视" tvg-logo="https://gh-proxy.org/raw.githubusercontent.com/jackycher/my-epg-generator/main/logo/湖南卫视.png" group-title="WS频道" catchup="default" catchup-source="rtsp://61.135.88.136/TVOD/88888892/224/3221225871/10000100000000060000000000025095_0.smil?playseek=${(b)yyyyMMddHHmmss}-${(e)yyyyMMddHHmmss}",湖南卫视

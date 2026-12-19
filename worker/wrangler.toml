@@ -1,0 +1,23 @@
+# epg-trigger Worker：用 Cloudflare 定时触发 GitHub Actions
+#
+# 单独一份配置，不影响根目录 wrangler.toml 的 Pages 部署。
+# 部署：在本目录执行 npx wrangler deploy
+
+name = "epg-trigger"
+main = "src/index.js"
+compatibility_date = "2026-12-01"
+
+# 定时触发：UTC 时间
+# "0 0 * * *" = UTC 00:00 = 北京时间 08:00
+[triggers]
+crons = ["0 0 * * *"]
+
+[vars]
+GITHUB_OWNER = "jackycher"
+GITHUB_REPO = "my-epg-generator"
+WORKFLOW_FILE = "main.yml"
+WORKFLOW_REF = "main"
+
+# 以下两个通过 secret 设置，不要写进本文件：
+#   npx wrangler secret put GH_PAT        # 必填，PAT 需含 repo + workflow 权限
+#   npx wrangler secret put DISPATCH_KEY  # 选填，给 /run 手动测试接口加个口令
